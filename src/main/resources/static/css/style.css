@@ -1,0 +1,189 @@
+/* Page background */
+body {
+    background-color: #E8F6F8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1D3762;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Summary Cards */
+.card-income {
+    background-color: #1D3762;
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.card-expense {
+    background-color: #2C7695;
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.card-balance {
+    background-color: #50B8C3;
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* White card box */
+.white-box {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Page title */
+.page-title {
+    color: #1D3762;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+/* Navbar buttons */
+.btn-navy {
+    background-color: #1D3762;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-navy:hover {
+    background-color: #2C7695;
+    color: white;
+}
+
+.btn-teal {
+    background-color: #2C7695;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-teal:hover {
+    background-color: #50B8C3;
+    color: white;
+}
+
+.btn-cyan {
+    background-color: #50B8C3;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-cyan:hover {
+    background-color: #2C7695;
+    color: white;
+}
+
+/* Form label */
+.form-label-custom {
+    color: #1D3762;
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Form heading strip */
+.form-heading {
+    background-color: #1D3762;
+    color: white;
+    padding: 14px 20px;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Table heading row */
+.table-head-row {
+    background-color: #1D3762;
+    color: white;
+}
+
+.table-head-row th {
+    color: white !important;
+    padding: 12px;
+}
+
+/* Badge income */
+.badge-income {
+    background-color: #1D3762;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Badge expense */
+.badge-expense {
+    background-color: #50B8C3;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Submit button full width */
+.btn-submit {
+    background-color: #1D3762;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #2C7695;
+}
+
+/* Edit submit button */
+.btn-submit-teal {
+    background-color: #2C7695;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-submit-teal:hover {
+    background-color: #50B8C3;
+}

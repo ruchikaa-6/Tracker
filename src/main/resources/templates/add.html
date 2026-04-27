@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Transaction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link th:href="@{/css/style.css}" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <span class="navbar-brand">Fintrix</span>
+    <div>
+        <a href="/reports" class="btn-teal me-2">Reports</a>
+        <a href="/" class="btn-teal me-2">Back</a>
+    </div>
+</nav>
+
+<div class="container">
+    <p class="page-title">Add New Transaction</p>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div style="background:white; border-radius:10px; overflow:hidden;">
+
+                <div class="form-heading">
+                    Fill Transaction Details
+                </div>
+
+                <div style="padding:25px;">
+                    <form th:action="@{/save}"
+                          th:object="${transaction}"
+                          method="post">
+
+                        <div style="margin-bottom:15px;">
+                            <label class="form-label-custom">Title</label>
+                            <input type="text"
+                                   class="form-control"
+                                   th:field="*{title}"
+                                   required
+                                   placeholder="e.g. Salary, Groceries">
+                        </div>
+
+                        <div style="margin-bottom:15px;">
+                            <label class="form-label-custom">Amount (₹)</label>
+                            <input type="number"
+                                   step="0.01"
+                                   class="form-control"
+                                   th:field="*{amount}"
+                                   required
+                                   placeholder="0.00">
+                        </div>
+
+                        <div style="margin-bottom:15px;">
+                            <label class="form-label-custom">Type</label>
+                            <select class="form-select"
+                                    th:field="*{type}"
+                                    required>
+                                <option value="">Select Type</option>
+                                <option value="INCOME">Income</option>
+                                <option value="EXPENSE">Expense</option>
+                            </select>
+                        </div>
+
+                        <div style="margin-bottom:15px;">
+                            <label class="form-label-custom">Category</label>
+                            <select class="form-select"
+                                    th:field="*{category}"
+                                    required>
+                                <option value="">Select Category</option>
+                                <option value="Salary">Salary</option>
+                                <option value="Freelance">Freelance</option>
+                                <option value="Food">Food</option>
+                                <option value="Rent">Rent</option>
+                                <option value="Transport">Transport</option>
+                                <option value="Shopping">Shopping</option>
+                                <option value="Bills">Bills</option>
+                                <option value="Health">Health</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div style="margin-bottom:15px;">
+                            <label class="form-label-custom">Date</label>
+                            <input type="date"
+                                   class="form-control"
+                                   th:field="*{date}"
+                                   required>
+                        </div>
+
+                        <div style="margin-bottom:20px;">
+                            <label class="form-label-custom">
+                                Note (optional)
+                            </label>
+                            <textarea class="form-control"
+                                      th:field="*{note}"
+                                      rows="2"
+                                      placeholder="Any note...">
+                            </textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            Save Transaction
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
